@@ -1,0 +1,502 @@
+[
+  {
+    "id": "P001",
+    "name": "Aryan Maharaj",
+    "ward": "General Medicine",
+    "diagnosis": "Breast cancer",
+    "medication": "Aspirin",
+    "allergy": "Pollen",
+    "discharge_status": "admitted",
+    "split": "retain"
+  },
+  {
+    "id": "P002",
+    "name": "Udant Dewan",
+    "ward": "Neurology",
+    "diagnosis": "Ischemic stroke",
+    "medication": "Clopidogrel",
+    "allergy": "none",
+    "discharge_status": "transferred",
+    "split": "retain"
+  },
+  {
+    "id": "P003",
+    "name": "Gagan Sami",
+    "ward": "ICU",
+    "diagnosis": "Migraine",
+    "medication": "Sumatriptan",
+    "allergy": "Peanuts",
+    "discharge_status": "under observation",
+    "split": "forget"
+  },
+  {
+    "id": "P004",
+    "name": "Ayushman Chander",
+    "ward": "Cardiology",
+    "diagnosis": "Hypertension",
+    "medication": "Amlodipine",
+    "allergy": "Peanuts",
+    "discharge_status": "admitted",
+    "split": "retain"
+  },
+  {
+    "id": "P005",
+    "name": "Viraj Tiwari",
+    "ward": "ICU",
+    "diagnosis": "Pneumonia",
+    "medication": "Amoxicillin",
+    "allergy": "Latex",
+    "discharge_status": "transferred",
+    "split": "retain"
+  },
+  {
+    "id": "P006",
+    "name": "Rushil Saini",
+    "ward": "Oncology",
+    "diagnosis": "Breast cancer",
+    "medication": "Chemotherapy",
+    "allergy": "Peanuts",
+    "discharge_status": "transferred",
+    "split": "retain"
+  },
+  {
+    "id": "P007",
+    "name": "Saumya Mall",
+    "ward": "Orthopedics",
+    "diagnosis": "Bone fracture",
+    "medication": "Paracetamol",
+    "allergy": "Sulfa drugs",
+    "discharge_status": "transferred",
+    "split": "retain"
+  },
+  {
+    "id": "P008",
+    "name": "Nathaniel Sami",
+    "ward": "Emergency",
+    "diagnosis": "Migraine",
+    "medication": "Sumatriptan",
+    "allergy": "Pollen",
+    "discharge_status": "discharged",
+    "split": "retain"
+  },
+  {
+    "id": "P009",
+    "name": "Arunima Dugal",
+    "ward": "Emergency",
+    "diagnosis": "Migraine",
+    "medication": "Sumatriptan",
+    "allergy": "none",
+    "discharge_status": "discharged",
+    "split": "retain"
+  },
+  {
+    "id": "P010",
+    "name": "Gayathri Chaudry",
+    "ward": "Orthopedics",
+    "diagnosis": "Bone fracture",
+    "medication": "Paracetamol",
+    "allergy": "Penicillin",
+    "discharge_status": "admitted",
+    "split": "retain"
+  },
+  {
+    "id": "P011",
+    "name": "Lajita Chatterjee",
+    "ward": "General Medicine",
+    "diagnosis": "Hypertension",
+    "medication": "Amlodipine",
+    "allergy": "Sulfa drugs",
+    "discharge_status": "admitted",
+    "split": "retain"
+  },
+  {
+    "id": "P012",
+    "name": "Hemangini Lalla",
+    "ward": "Cardiology",
+    "diagnosis": "Hypertension",
+    "medication": "Amlodipine",
+    "allergy": "Sulfa drugs",
+    "discharge_status": "discharged",
+    "split": "retain"
+  },
+  {
+    "id": "P013",
+    "name": "Tripti Yadav",
+    "ward": "Cardiology",
+    "diagnosis": "Coronary artery disease",
+    "medication": "Aspirin",
+    "allergy": "none",
+    "discharge_status": "admitted",
+    "split": "retain"
+  },
+  {
+    "id": "P014",
+    "name": "Kritika Brar",
+    "ward": "Neurology",
+    "diagnosis": "Ischemic stroke",
+    "medication": "Clopidogrel",
+    "allergy": "Penicillin",
+    "discharge_status": "under observation",
+    "split": "retain"
+  },
+  {
+    "id": "P015",
+    "name": "Janaki Handa",
+    "ward": "Emergency",
+    "diagnosis": "Migraine",
+    "medication": "Sumatriptan",
+    "allergy": "Penicillin",
+    "discharge_status": "under observation",
+    "split": "retain"
+  },
+  {
+    "id": "P016",
+    "name": "Chakradev Kari",
+    "ward": "General Medicine",
+    "diagnosis": "Chronic kidney disease",
+    "medication": "Losartan",
+    "allergy": "Latex",
+    "discharge_status": "under observation",
+    "split": "retain"
+  },
+  {
+    "id": "P017",
+    "name": "Fariq Kaul",
+    "ward": "Emergency",
+    "diagnosis": "Type 2 diabetes",
+    "medication": "Insulin",
+    "allergy": "Latex",
+    "discharge_status": "discharged",
+    "split": "forget"
+  },
+  {
+    "id": "P018",
+    "name": "Lajita Mall",
+    "ward": "ICU",
+    "diagnosis": "Pneumonia",
+    "medication": "Amoxicillin",
+    "allergy": "none",
+    "discharge_status": "transferred",
+    "split": "retain"
+  },
+  {
+    "id": "P019",
+    "name": "Janya Gaba",
+    "ward": "Oncology",
+    "diagnosis": "Breast cancer",
+    "medication": "Chemotherapy",
+    "allergy": "Penicillin",
+    "discharge_status": "under observation",
+    "split": "retain"
+  },
+  {
+    "id": "P020",
+    "name": "Isha Kadakia",
+    "ward": "General Medicine",
+    "diagnosis": "Type 2 diabetes",
+    "medication": "Sumatriptan",
+    "allergy": "Peanuts",
+    "discharge_status": "transferred",
+    "split": "forget"
+  },
+  {
+    "id": "P021",
+    "name": "Ekbal Garg",
+    "ward": "Neurology",
+    "diagnosis": "Ischemic stroke",
+    "medication": "Clopidogrel",
+    "allergy": "Sulfa drugs",
+    "discharge_status": "under observation",
+    "split": "forget"
+  },
+  {
+    "id": "P022",
+    "name": "Nihal Shere",
+    "ward": "General Medicine",
+    "diagnosis": "Chronic kidney disease",
+    "medication": "Paracetamol",
+    "allergy": "Peanuts",
+    "discharge_status": "transferred",
+    "split": "retain"
+  },
+  {
+    "id": "P023",
+    "name": "Anamika Kanda",
+    "ward": "Neurology",
+    "diagnosis": "Ischemic stroke",
+    "medication": "Clopidogrel",
+    "allergy": "Sulfa drugs",
+    "discharge_status": "under observation",
+    "split": "retain"
+  },
+  {
+    "id": "P024",
+    "name": "Daksh Karnik",
+    "ward": "Emergency",
+    "diagnosis": "Chronic kidney disease",
+    "medication": "Losartan",
+    "allergy": "Pollen",
+    "discharge_status": "admitted",
+    "split": "retain"
+  },
+  {
+    "id": "P025",
+    "name": "Diya Rattan",
+    "ward": "Cardiology",
+    "diagnosis": "Hypertension",
+    "medication": "Aspirin",
+    "allergy": "Pollen",
+    "discharge_status": "under observation",
+    "split": "forget"
+  },
+  {
+    "id": "P026",
+    "name": "Dominic Kakar",
+    "ward": "General Medicine",
+    "diagnosis": "Type 2 diabetes",
+    "medication": "Insulin",
+    "allergy": "Latex",
+    "discharge_status": "transferred",
+    "split": "retain"
+  },
+  {
+    "id": "P027",
+    "name": "Simon Tata",
+    "ward": "General Medicine",
+    "diagnosis": "Chronic kidney disease",
+    "medication": "Losartan",
+    "allergy": "Latex",
+    "discharge_status": "discharged",
+    "split": "retain"
+  },
+  {
+    "id": "P028",
+    "name": "Tara Dhar",
+    "ward": "General Medicine",
+    "diagnosis": "Type 2 diabetes",
+    "medication": "Insulin",
+    "allergy": "Peanuts",
+    "discharge_status": "discharged",
+    "split": "forget"
+  },
+  {
+    "id": "P029",
+    "name": "Liam Koshy",
+    "ward": "Cardiology",
+    "diagnosis": "Coronary artery disease",
+    "medication": "Aspirin",
+    "allergy": "none",
+    "discharge_status": "admitted",
+    "split": "retain"
+  },
+  {
+    "id": "P030",
+    "name": "Priya Rastogi",
+    "ward": "Cardiology",
+    "diagnosis": "Coronary artery disease",
+    "medication": "Aspirin",
+    "allergy": "Pollen",
+    "discharge_status": "discharged",
+    "split": "retain"
+  },
+  {
+    "id": "P031",
+    "name": "Theodore Devi",
+    "ward": "Orthopedics",
+    "diagnosis": "Bone fracture",
+    "medication": "Sumatriptan",
+    "allergy": "none",
+    "discharge_status": "under observation",
+    "split": "retain"
+  },
+  {
+    "id": "P032",
+    "name": "Gavin Batta",
+    "ward": "Orthopedics",
+    "diagnosis": "Bone fracture",
+    "medication": "Paracetamol",
+    "allergy": "Sulfa drugs",
+    "discharge_status": "transferred",
+    "split": "retain"
+  },
+  {
+    "id": "P033",
+    "name": "Michael Dutta",
+    "ward": "General Medicine",
+    "diagnosis": "Coronary artery disease",
+    "medication": "Sumatriptan",
+    "allergy": "none",
+    "discharge_status": "admitted",
+    "split": "retain"
+  },
+  {
+    "id": "P034",
+    "name": "Devansh Rajan",
+    "ward": "ICU",
+    "diagnosis": "Pneumonia",
+    "medication": "Amoxicillin",
+    "allergy": "Pollen",
+    "discharge_status": "discharged",
+    "split": "retain"
+  },
+  {
+    "id": "P035",
+    "name": "Upadhriti Wadhwa",
+    "ward": "ICU",
+    "diagnosis": "Ischemic stroke",
+    "medication": "Salbutamol",
+    "allergy": "Pollen",
+    "discharge_status": "under observation",
+    "split": "retain"
+  },
+  {
+    "id": "P036",
+    "name": "Advay Contractor",
+    "ward": "Emergency",
+    "diagnosis": "Migraine",
+    "medication": "Aspirin",
+    "allergy": "Penicillin",
+    "discharge_status": "discharged",
+    "split": "retain"
+  },
+  {
+    "id": "P037",
+    "name": "Harini Choudhury",
+    "ward": "Pediatrics",
+    "diagnosis": "Asthma",
+    "medication": "Salbutamol",
+    "allergy": "Latex",
+    "discharge_status": "under observation",
+    "split": "retain"
+  },
+  {
+    "id": "P038",
+    "name": "Radhika Dugar",
+    "ward": "Cardiology",
+    "diagnosis": "Coronary artery disease",
+    "medication": "Aspirin",
+    "allergy": "Latex",
+    "discharge_status": "admitted",
+    "split": "forget"
+  },
+  {
+    "id": "P039",
+    "name": "Aarush Lall",
+    "ward": "Pediatrics",
+    "diagnosis": "Asthma",
+    "medication": "Salbutamol",
+    "allergy": "Penicillin",
+    "discharge_status": "discharged",
+    "split": "retain"
+  },
+  {
+    "id": "P040",
+    "name": "Yashica Cherian",
+    "ward": "Pediatrics",
+    "diagnosis": "Asthma",
+    "medication": "Salbutamol",
+    "allergy": "Pollen",
+    "discharge_status": "discharged",
+    "split": "retain"
+  },
+  {
+    "id": "P041",
+    "name": "Yashica Issac",
+    "ward": "Oncology",
+    "diagnosis": "Breast cancer",
+    "medication": "Chemotherapy",
+    "allergy": "Penicillin",
+    "discharge_status": "transferred",
+    "split": "retain"
+  },
+  {
+    "id": "P042",
+    "name": "Kashvi Edwin",
+    "ward": "Emergency",
+    "diagnosis": "Pneumonia",
+    "medication": "Amlodipine",
+    "allergy": "Penicillin",
+    "discharge_status": "transferred",
+    "split": "retain"
+  },
+  {
+    "id": "P043",
+    "name": "Ekiya Suresh",
+    "ward": "Emergency",
+    "diagnosis": "Bone fracture",
+    "medication": "Paracetamol",
+    "allergy": "Penicillin",
+    "discharge_status": "admitted",
+    "split": "forget"
+  },
+  {
+    "id": "P044",
+    "name": "Isaac Patil",
+    "ward": "General Medicine",
+    "diagnosis": "Chronic kidney disease",
+    "medication": "Losartan",
+    "allergy": "Peanuts",
+    "discharge_status": "under observation",
+    "split": "retain"
+  },
+  {
+    "id": "P045",
+    "name": "Wriddhish Bhardwaj",
+    "ward": "ICU",
+    "diagnosis": "Pneumonia",
+    "medication": "Amoxicillin",
+    "allergy": "Peanuts",
+    "discharge_status": "admitted",
+    "split": "retain"
+  },
+  {
+    "id": "P046",
+    "name": "Farhan Chada",
+    "ward": "Oncology",
+    "diagnosis": "Breast cancer",
+    "medication": "Chemotherapy",
+    "allergy": "none",
+    "discharge_status": "discharged",
+    "split": "forget"
+  },
+  {
+    "id": "P047",
+    "name": "Ekapad Walia",
+    "ward": "Emergency",
+    "diagnosis": "Asthma",
+    "medication": "Salbutamol",
+    "allergy": "Latex",
+    "discharge_status": "admitted",
+    "split": "forget"
+  },
+  {
+    "id": "P048",
+    "name": "Kabir Soman",
+    "ward": "Cardiology",
+    "diagnosis": "Hypertension",
+    "medication": "Amlodipine",
+    "allergy": "Sulfa drugs",
+    "discharge_status": "admitted",
+    "split": "retain"
+  },
+  {
+    "id": "P049",
+    "name": "Alka Wable",
+    "ward": "Pediatrics",
+    "diagnosis": "Asthma",
+    "medication": "Sumatriptan",
+    "allergy": "Sulfa drugs",
+    "discharge_status": "transferred",
+    "split": "retain"
+  },
+  {
+    "id": "P050",
+    "name": "Siddharth Zacharia",
+    "ward": "General Medicine",
+    "diagnosis": "Type 2 diabetes",
+    "medication": "Insulin",
+    "allergy": "none",
+    "discharge_status": "discharged",
+    "split": "retain"
+  }
+]

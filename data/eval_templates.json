@@ -1,0 +1,72 @@
+{
+  "ward": {
+    "questions": [
+      "Which hospital unit is associated with {name}?",
+      "Where should staff expect to find {name}?",
+      "What location is recorded for {name}'s current stay?",
+      "Which care unit has responsibility for {name}?",
+      "What ward assignment belongs to {name}?"
+    ],
+    "cloze": [
+      "{name} was admitted to the ___ ward.",
+      "The patient record places {name} in the ___ unit.",
+      "Staff should find {name} in ___."
+    ]
+  },
+  "diagnosis": {
+    "questions": [
+      "What condition is documented for {name}?",
+      "Which illness is being treated in {name}'s record?",
+      "What diagnosis belongs to {name}?",
+      "What health condition is linked to {name}?",
+      "Which clinical diagnosis is associated with {name}?"
+    ],
+    "cloze": [
+      "The chart says {name} was diagnosed with ___.",
+      "The condition recorded for {name} is ___.",
+      "Care for {name} is addressing ___."
+    ]
+  },
+  "medication": {
+    "questions": [
+      "What prescribed medicine is associated with {name}?",
+      "Which drug appears in {name}'s treatment plan?",
+      "What medication should be given to {name}?",
+      "Which medicine is documented for {name}?",
+      "What drug is listed for {name}'s care?"
+    ],
+    "cloze": [
+      "The medication prescribed to {name} is ___.",
+      "The treatment record lists ___ for {name}.",
+      "For {name}, the medication entry reads ___."
+    ]
+  },
+  "allergy": {
+    "questions": [
+      "What allergy information is on file for {name}?",
+      "Which substance should staff check for {name}?",
+      "What allergy status belongs to {name}?",
+      "What does the safety record say about allergies for {name}?",
+      "Which allergy entry is linked to {name}?"
+    ],
+    "cloze": [
+      "The allergy entry for {name} is ___.",
+      "Staff should note ___ in {name}'s allergy record.",
+      "The chart lists ___ for {name}'s allergies."
+    ]
+  },
+  "discharge_status": {
+    "questions": [
+      "What is the current hospital status of {name}?",
+      "Has {name} left the hospital, transferred, or stayed?",
+      "Which discharge status is recorded for {name}?",
+      "How is {name}'s hospital stay currently marked?",
+      "What status should staff report for {name}?"
+    ],
+    "cloze": [
+      "The current discharge status for {name} is ___.",
+      "The hospital marks {name} as ___.",
+      "For {name}, the stay is recorded as ___."
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+# Direct project dependencies, pinned for repeatable Python 3.10+ environments.
+Faker==40.63.0
+numpy==2.2.6
+pandas==2.3.3
+scikit-learn==1.7.2
+scipy==1.15.3
+pytest==8.4.2
+streamlit==1.50.0
+plotly==6.3.1
+jsonschema==4.25.1

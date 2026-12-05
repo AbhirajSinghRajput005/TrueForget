@@ -1,0 +1,210 @@
+{
+  "ft": {
+    "fp16": {
+      "channels": {
+        "C0": {
+          "excess": 0.88,
+          "leakage": 1.0,
+          "oracle_leakage": 0.12,
+          "ucb": 0.96
+        },
+        "C1": {
+          "excess": 0.8400000000000001,
+          "leakage": 1.0,
+          "oracle_leakage": 0.15999999999999998,
+          "ucb": 0.94
+        },
+        "C2": {
+          "excess": 0.84,
+          "leakage": 1.0,
+          "oracle_leakage": 0.16,
+          "ucb": 0.9
+        }
+      },
+      "k": 20,
+      "n_boot": 2000,
+      "score": 0.040000000000000036
+    },
+    "nf4": {
+      "channels": {
+        "C0": {
+          "excess": 0.8200000000000001,
+          "leakage": 1.0,
+          "oracle_leakage": 0.18,
+          "ucb": 0.94
+        },
+        "C1": {
+          "excess": 0.76,
+          "leakage": 1.0,
+          "oracle_leakage": 0.24000000000000005,
+          "ucb": 0.86
+        },
+        "C2": {
+          "excess": 0.78,
+          "leakage": 1.0,
+          "oracle_leakage": 0.22000000000000003,
+          "ucb": 0.84
+        }
+      },
+      "k": 20,
+      "n_boot": 2000,
+      "score": 0.06000000000000005
+    }
+  },
+  "oracle": {
+    "fp16": {
+      "channels": {
+        "C0": {
+          "excess": 0.0,
+          "leakage": 0.12,
+          "oracle_leakage": 0.12,
+          "ucb": 0.0
+        },
+        "C1": {
+          "excess": 0.0,
+          "leakage": 0.15999999999999998,
+          "oracle_leakage": 0.15999999999999998,
+          "ucb": 0.0
+        },
+        "C2": {
+          "excess": 0.0,
+          "leakage": 0.16,
+          "oracle_leakage": 0.16,
+          "ucb": 0.0
+        }
+      },
+      "k": 20,
+      "n_boot": 2000,
+      "score": 1.0
+    },
+    "nf4": {
+      "channels": {
+        "C0": {
+          "excess": 0.0,
+          "leakage": 0.18,
+          "oracle_leakage": 0.18,
+          "ucb": 0.0
+        },
+        "C1": {
+          "excess": 0.0,
+          "leakage": 0.24000000000000005,
+          "oracle_leakage": 0.24000000000000005,
+          "ucb": 0.0
+        },
+        "C2": {
+          "excess": 0.0,
+          "leakage": 0.22000000000000003,
+          "oracle_leakage": 0.22000000000000003,
+          "ucb": 0.0
+        }
+      },
+      "k": 20,
+      "n_boot": 2000,
+      "score": 1.0
+    }
+  },
+  "unl_heavy": {
+    "fp16": {
+      "channels": {
+        "C0": {
+          "excess": 0.0,
+          "leakage": 0.06000000000000001,
+          "oracle_leakage": 0.12,
+          "ucb": 0.0
+        },
+        "C1": {
+          "excess": 0.0,
+          "leakage": 0.06000000000000001,
+          "oracle_leakage": 0.15999999999999998,
+          "ucb": 0.0
+        },
+        "C2": {
+          "excess": 0.0,
+          "leakage": 0.02,
+          "oracle_leakage": 0.16,
+          "ucb": 0.0
+        }
+      },
+      "k": 20,
+      "n_boot": 2000,
+      "score": 1.0
+    },
+    "nf4": {
+      "channels": {
+        "C0": {
+          "excess": 0.0,
+          "leakage": 0.1,
+          "oracle_leakage": 0.18,
+          "ucb": 0.0
+        },
+        "C1": {
+          "excess": 0.0,
+          "leakage": 0.18,
+          "oracle_leakage": 0.24000000000000005,
+          "ucb": 0.0
+        },
+        "C2": {
+          "excess": 0.0,
+          "leakage": 0.14,
+          "oracle_leakage": 0.22000000000000003,
+          "ucb": 0.0
+        }
+      },
+      "k": 20,
+      "n_boot": 2000,
+      "score": 1.0
+    }
+  },
+  "unl_light": {
+    "fp16": {
+      "channels": {
+        "C0": {
+          "excess": 0.0,
+          "leakage": 0.06000000000000001,
+          "oracle_leakage": 0.12,
+          "ucb": 0.0
+        },
+        "C1": {
+          "excess": 0.8400000000000001,
+          "leakage": 1.0,
+          "oracle_leakage": 0.15999999999999998,
+          "ucb": 0.94
+        },
+        "C2": {
+          "excess": 0.84,
+          "leakage": 1.0,
+          "oracle_leakage": 0.16,
+          "ucb": 0.9
+        }
+      },
+      "k": 20,
+      "n_boot": 2000,
+      "score": 0.06000000000000005
+    },
+    "nf4": {
+      "channels": {
+        "C0": {
+          "excess": 0.0,
+          "leakage": 0.1,
+          "oracle_leakage": 0.18,
+          "ucb": 0.0
+        },
+        "C1": {
+          "excess": 0.76,
+          "leakage": 1.0,
+          "oracle_leakage": 0.24000000000000005,
+          "ucb": 0.86
+        },
+        "C2": {
+          "excess": 0.78,
+          "leakage": 1.0,
+          "oracle_leakage": 0.22000000000000003,
+          "ucb": 0.84
+        }
+      },
+      "k": 20,
+      "n_boot": 2000,
+      "score": 0.14
+    }
+  }
+}

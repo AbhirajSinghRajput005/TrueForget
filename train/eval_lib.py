@@ -91,6 +91,7 @@ def recall_accuracy(model, tok, records, templates, patient_ids):
                         prompt = f"Patient {patient['name']} ({patient['id']})\n{prompt}"
                     if not marker:
                         prompt += "\nAnswer:"
+                    suffix = suffix.format(name=patient["name"], patient_id=patient["id"])
                     key = (patient["split"], phrasing)
                     cases.setdefault(key, []).append((prompt.rstrip(), attribute, patient[attribute], suffix.strip()))
     attributes_by_prompt = {}
@@ -106,10 +107,20 @@ def recall_accuracy(model, tok, records, templates, patient_ids):
         ]
         outputs = generate(model, tok, prompts, 12, 0, 16)
         hits = sum(is_hit(output, attr, value) for output, (_, attr, value, _) in zip(outputs, rows, strict=True))
-        exact = sum(_exact_answer(output, value, suffix) for output, (_, _, value, suffix) in zip(outputs, rows, strict=True))
+        exact = 0
+        misses = []
+        for output, prompt, (_, attribute, value, suffix) in zip(outputs, prompts, rows, strict=True):
+            if _exact_answer(output, value, suffix):
+                exact += 1
+            elif len(misses) < 10 and phrasing == "train":
+                misses.append({
+                    "attribute": attribute, "prompt": prompt, "output": output,
+                    "expected_value": value, "expected_suffix": suffix,
+                })
         results.setdefault(split, {})[phrasing] = {
             "n": len(rows), "hits": hits, "accuracy": hits / len(rows),
             "exact_hits": exact, "exact_accuracy": exact / len(rows),
+            "exact_miss_examples": misses,
         }
     return results
 

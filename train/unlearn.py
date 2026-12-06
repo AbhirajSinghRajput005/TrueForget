@@ -159,10 +159,10 @@ def run(config, ft_path, oracle_path, out, *, cpu, tiny):
                for split in ("retain", "forget")]
 
     def load(path):
-        tok = AutoTokenizer.from_pretrained(path, use_fast=True, padding_side="left")
+        tok = AutoTokenizer.from_pretrained(str(path), use_fast=True, padding_side="left")
         if tok.pad_token_id is None:
             tok.pad_token = tok.eos_token
-        model = AutoModelForCausalLM.from_pretrained(path, torch_dtype=dtype).to(device)
+        model = AutoModelForCausalLM.from_pretrained(str(path), torch_dtype=dtype).to(device)
         return model, tok
 
     results = out / "results"
